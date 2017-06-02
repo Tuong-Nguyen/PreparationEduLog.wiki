@@ -16,6 +16,6 @@ They are cached data:
    * Interface for other service to communicate
 * A service to synchronize data get from or send data to http request module
 ## Application to Server
-It can be a SyncAdapter for Cached Data
-## Server to Application
 It can be a Handler for realtime data
+## Server to Application
+It can be a SyncAdapter for Cached Data
