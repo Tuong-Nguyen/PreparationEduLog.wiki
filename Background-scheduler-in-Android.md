@@ -13,3 +13,7 @@ An application needs to perform a local event at exact time or inexact interval.
 ### Not Good
 Scheduling network-related tasks
 # Job Scheduler
+* Background work, especially networking.
+* Perform `JobSerivce`
+   * Criteria: the device is charging, idle, connected to a network or an unmetered network
+   * Other: at a later time
