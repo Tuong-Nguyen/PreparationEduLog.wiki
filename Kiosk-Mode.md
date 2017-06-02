@@ -1,3 +1,9 @@
+# Requirement/Concern
+Kiosk mode:  
+* Edulog app run only
+* No voice in the motion
+* Dim screen in the motion
+
 # Lock-task mode for Single-purpose device
 https://github.com/Tuong-Nguyen/Android/wiki/Research-114-Kiosk-Mode-Android-application#screen-spinning-or-task-locking-kiosk-mode-in-android-lollipop-and-marshmallow
 
