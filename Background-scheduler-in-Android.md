@@ -27,6 +27,8 @@
 * Background work, especially networking.
 ### Cons
 * It's compatible only with API level 21 and higher
+## Usage
+[How to use JobScheduler](../Job-Scheduler)
 # Sync Adapter
 * Could be triggered from data changes in either the server or device or by elapsed time and time of day
 * Support batching
