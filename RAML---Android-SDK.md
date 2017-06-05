@@ -18,3 +18,6 @@ The idea is to generate Android sdk for communicating with this Edulog restful A
     - If the RAML API is changed, what we need to do?
     - Steps to generate Android sdk  
     - ...
+
+# Reference
+[Restlet API Editor](https://studio.restlet.com/apis/local/resources/~2Fcontacts~2F/operations/get)
