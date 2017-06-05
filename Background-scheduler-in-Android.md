@@ -16,6 +16,7 @@
 * Perform `JobSerivce`
    * Criteria: the device is charging, idle, connected to a network or an unmetered network
    * Other: at a later time
+* `JobService` runs on **main thread**
 * Support batching
 * If `JobService` run failed, `JobScheduler` will return its information and the job can be rescheduled or handled by developers.
 * `JobService` must override
