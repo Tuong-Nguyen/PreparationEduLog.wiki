@@ -78,6 +78,7 @@ public class HttpJobService extends JobService {
 ```java
    JobInfo jobInfo = builder.build();
 ```
+* [JobInfo.Builder](https://developer.android.com/reference/android/app/job/JobInfo.Builder.html)
 ## JobScheduler
 * Create `JobScheduler` object
 ```java
