@@ -7,13 +7,43 @@
 * Alarms are wiped out during device reboot. Needs:
    * Register `RECEIVE_BOOT_COMPLETE` permission
    * Reschedule alarms in BroadcastReceiver
-## Applying
-### Good
-An application needs to perform a local event at exact time or inexact interval. Ex: alarm clock, reminder application
-### Not Good
-Scheduling network-related tasks
+## Pros Cons
+### Pros
+* An application needs to perform a local event at exact time or inexact interval. Ex: alarm clock, reminder application
+### Cons
+* It's not compatible for scheduling network-related tasks
 # Job Scheduler
-* Background work, especially networking.
 * Perform `JobSerivce`
    * Criteria: the device is charging, idle, connected to a network or an unmetered network
    * Other: at a later time
+* Support batching
+* If `JobService` run failed, `JobScheduler` will return its information and the job can be rescheduled or handled by developers.
+* `JobService` must override
+   * onStartJob(JobParams params) - **runs on main thread**
+   * onStopJob(JobParams params)
+## Pros Cons
+### Pros
+* Background work, especially networking.
+### Cons
+* It's compatible only with API level 21 and higher
+# Sync Adapter
+* Could be triggered from data changes in either the server or device or by elapsed time and time of day
+* Support batching
+* Syncs only when the device is connected to network
+* The sync can be transparent or not to users
+## How to use
+* Requires a subclass of `AbstractAccountAuthenticator` and `ContentProvider`
+* **CursorLoader automatically registers a ContentObserver to trigger a reload when data changes.**
+* Tell local data to sync with the server by:
+   * Calling `ContentResolver.requestSync()`
+   * Sync automatically with `setSyncAutomatically()`
+   * Add periodic syncs to `ContentResolver` with `addPeriodicSync()`
+## Pros Cons
+### Pros
+* Supports API level 7 and higher
+* Not required Google Play Services
+# Things to consider
+Answer these questions:
+* Will the scheduler need to exist outside of scope of the application lifecycle?
+* Will the app need to schedule networking?
+* Which scheduler will allow the support of the most users?
