@@ -56,3 +56,10 @@ They are cached data:
    * `Service`: polling about 5s to get data from `ContentProvider` and send to server
 ## Server to Application
 It can be a SyncAdapter framework: https://github.com/googlesamples/android-BasicSyncAdapter
+## Testing
+There are some behavior test cases to ensure the solution works:
+* Input from activity, motion detection, connection change is **mocked**
+* Http request module is **mocked**
+* Expect Http request module's send or get data method is called:
+   * For each 5s if it's realtime data
+   * For each 1h if it's cached data
