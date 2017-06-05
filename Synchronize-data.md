@@ -47,6 +47,11 @@ They are cached data:
    * Interface for other service to communicate
 * A service to synchronize data get from or send data to http request module
 ## Application to Server
-It can be a Handler for realtime data
+* Input get from (client):
+   * Activity
+   * Motion detection
+* There are components:
+   * `ContentProvider`: stores the data get from client
+   * `Service`: polling about 5s to get data from `ContentProvider` and send to server
 ## Server to Application
-It can be a SyncAdapter for Cached Data
+It can be a SyncAdapter framework: https://github.com/googlesamples/android-BasicSyncAdapter
