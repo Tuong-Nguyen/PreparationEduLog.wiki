@@ -50,6 +50,7 @@ They are cached data:
 * Input get from (client):
    * Activity
    * Motion detection
+   * Connection change notification
 * There are components:
    * `ContentProvider`: stores the data get from client
    * `Service`: polling about 5s to get data from `ContentProvider` and send to server
