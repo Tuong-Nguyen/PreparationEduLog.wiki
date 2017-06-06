@@ -12,7 +12,10 @@
    * Start after a minimal delay, ex: wait a minimum of 10 minutes
 * Constraints can be combined
 # How to use
-* There are three main parts: `JobInfo`, `JobService` and `JobScheduler`
+* There are three main parts: 
+- `JobInfo`: Define triggers - Schedule conditions.
+- `JobService`: Define what service does.
+- `JobScheduler`: Apply the JobInfos into JobService.
 ## JobService
 * Must be a subclass of `JobService`
 ```java
