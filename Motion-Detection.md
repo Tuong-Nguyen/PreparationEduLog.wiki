@@ -30,7 +30,7 @@ Therefore, we need to research solutions for motion detection
 **Cons:**
 * Require data connection, GPS enabled to work properly
 
-_Note: Both frameworks support update current location after specific period of time, see [GoogleApi's LocationRequest#setInterval](https://developers.google.com/android/reference/com/google/android/gms/location/LocationRequest#setInterval(long)) and [Android location framework LocationManager#requestLocationUpdates](https://developer.android.com/reference/android/location/LocationManager.html) for more details_
+_**Note**: Both frameworks support update current location after specific period of time, see [GoogleApi's LocationRequest#setInterval](https://developers.google.com/android/reference/com/google/android/gms/location/LocationRequest#setInterval(long)) and [Android location framework LocationManager#requestLocationUpdates](https://developer.android.com/reference/android/location/LocationManager.html) for more details_
 ## Use Accelerometer sensor
 **Pros:**
 * No need of data connection and GPS
