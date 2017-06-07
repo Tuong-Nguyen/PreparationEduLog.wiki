@@ -14,17 +14,18 @@ Therefore, we need to research solutions for motion detection
 * Point out the pros and cons of each solution.
 * Choose an option and the reason why.
 # Proposed Solutions:
-## Android framework location APIs
+## Google Play services location APIs
+We should use this solutions because:
+
 **Pros:**
+* According to Google document, this is recommended way of adding location awareness to our app
 * Provide handy way to detect current speed (not tested yet): [Location.getSpeed()](https://developer.android.com/reference/android/location/Location.html#getSpeed())
 * High accuracy
 
 **Cons:**
 * Require data connection, GPS enabled to work properly
-## Google Play services location APIs
-We should use this solutions because:
+## Android framework location APIs
 **Pros:**
-* According to Google document, this is recommended way of adding location awareness to our app
 * Provide handy way to detect current speed (not tested yet): [Location.getSpeed()](https://developer.android.com/reference/android/location/Location.html#getSpeed())
 * High accuracy
 
