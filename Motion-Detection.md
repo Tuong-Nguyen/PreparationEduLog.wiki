@@ -22,6 +22,7 @@ Therefore, we need to research solutions for motion detection
 **Cons:**
 * Require data connection, GPS enabled to work properly
 ## Google Play services location APIs
+We should use this solutions because:
 **Pros:**
 * According to Google document, this is recommended way of adding location awareness to our app
 * Provide handy way to detect current speed (not tested yet): [Location.getSpeed()](https://developer.android.com/reference/android/location/Location.html#getSpeed())
