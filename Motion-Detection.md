@@ -36,5 +36,5 @@ _Note: Both frameworks support update current location after specific period of 
 * No need of data connection and GPS
 
 **Cons:**
-* Sensor framework only provide raw data (displacement, time), we need to do some math and physics to calculate speed at a specific time
+* [Sensor framework](https://developer.android.com/guide/topics/sensors/sensors_overview.html)w data (displacement, time), we need to do some math and physics to calculate speed at a specific time
 * Low accuracy
