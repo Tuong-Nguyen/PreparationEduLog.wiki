@@ -3,8 +3,9 @@
    * Output: wiki, sample
 * [RxJava](https://github.com/ReactiveX/RxJava)
    * Reactive = Observable + Operator + Scheduler 
-      * onNext * onError | onComplete
-      * Sample of operator: create, concat
+   * Observer grammar: onNext * (onError | onComplete)?
+   * Sample of operator: create, concat
+   * Output: wiki (apply RxJava on Android), sample
 * [Dagger](https://github.com/google/dagger)
    * Output: wiki, sample
   
