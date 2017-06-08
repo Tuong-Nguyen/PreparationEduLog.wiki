@@ -1,6 +1,8 @@
 # Technical debts
 * [Android MVP](https://antonioleiva.com/mvp-android)
    * Output: wiki, sample
+* [Android Databinding](https://developer.android.com/topic/libraries/data-binding/index.html)
+   * **Should combine MVP and Data binding?**
 * [RxJava](https://github.com/ReactiveX/RxJava)
    * Reactive = Observable + Operator + Scheduler 
    * Observer grammar: onNext * (onError | onComplete)?
