@@ -30,18 +30,8 @@ Observable.combineLatest(emailChangeObservable, passwordChangeObservable, new Bi
     @Override
     public Boolean apply(@NonNull CharSequence email, @NonNull CharSequence password) throws Exception {
         boolean validEmail = Patterns.EMAIL_ADDRESS.matcher(email).matches();
-        if (!validEmail) {
-            mEmailWrapper.setError("Email is not valid.");
-        } else {
-            mEmailWrapper.setErrorEnabled(false);
-        }
-
         boolean validPassword = password.length() > 6;
-        if (!validPassword) {
-            mPasswordWrapper.setError("Password is not valid.");
-        } else {
-            mPasswordWrapper.setErrorEnabled(false);
-        }
+        // Display error message here
 
         return validEmail && validPassword;
     }
