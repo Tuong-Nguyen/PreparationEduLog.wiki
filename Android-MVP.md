@@ -27,3 +27,8 @@ Implements presentation logic by directing **UI changes** and handling **user in
 * Define a **View Surface**
 ## Whatever
 Whatever
+
+# Current preparation MVP
+* Use Android databinding
+* Did not combine databinding and MVP
+   * If an activity use databinding, it can not take advantage of MVP and otherwise
