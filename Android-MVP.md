@@ -10,7 +10,7 @@ MVP pattern is applied for Presentation layer in Android app
 ## View
 It is a View Surface (interface) that abstracts away the implementation of the *UI logic*, and is typically implemented  by a **View**, **Activity** or **Fragment**
 
-![](https://github.com/Tuong-Nguyen/PreparationEduLog/blob/master/MVP_Android.png)
+![](https://github.com/Tuong-Nguyen/PreparationEduLog/blob/master/wiki_resource/MVP_Android.png)
 ### Responsibilities
 * Screen **layout**
 * **Animations**/transition
@@ -19,7 +19,7 @@ It is a View Surface (interface) that abstracts away the implementation of the *
 ## Presenter
 Implements presentation logic by directing **UI changes** and handling **user input**
 
-![](https://github.com/Tuong-Nguyen/PreparationEduLog/blob/master/MVP_Android_Presenter.png)
+![](https://github.com/Tuong-Nguyen/PreparationEduLog/blob/master/wiki_resource/MVP_Android_Presenter.png)
 ### Responsibilities
 * Direct **UI changes**
 * Handle user triggered **UI events**
