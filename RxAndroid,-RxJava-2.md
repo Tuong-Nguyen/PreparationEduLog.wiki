@@ -78,7 +78,12 @@ disposable.dispose();
 ```
 * Use Subscriber:
 
-We can no longer register a Subscriber to Observable, instead of that, we must use `Flowable` - which is similar to Observable, but has a few differences: https://github.com/ReactiveX/RxJava/wiki/What's-different-in-2.0#observable-and-flowable
+We can no longer register a Subscriber to Observable, instead of that, we must use `Flowable` - which is similar to Observable, but has a few differences: 
+
+    - Observable is used for UI event, flow of items is short (no more than 1000 elements)
+    - Flowable is ideally for dealing with 10k+ of elements, handling I/O stuff related to database or networking
+
+Visit https://github.com/ReactiveX/RxJava/wiki/What's-different-in-2.0#observable-and-flowable for more information
 
 `ResourceSubscriber` is one kind of Subscriber which can unsubscribe (or dispose) itself
 ```java
@@ -104,7 +109,8 @@ observable
         });
 ```
 
-# Search suggestion:
+# Handle UI event with RxJava
+## Search suggestion:
 When user typing text in the search box, instead of display search suggestion immediately, we will wait for a specific delay interval and only showing the last one
 ```java
 RxTextView.textChangeEvents(inputSearchText)
@@ -116,7 +122,7 @@ RxTextView.textChangeEvents(inputSearchText)
 `RxTextView.textChangeEvents` is a handy method provided by [RxBinding](https://github.com/JakeWharton/RxBinding) library to creating observable for `EditText onTextChanged` event
 
 `debounce` operator is used to schedule when to emitting message to observer
-# Form validation
+## Form validation
 _Form validation is extremely easy with RxAndroid_
 * First, we create observable for each input field (for example: username and password):
 ```java
@@ -141,3 +147,7 @@ Observable.combineLatest(emailChangeObservable, passwordChangeObservable, new Bi
 ```
 `combineLatest` operator will combine the latest item emitted by each Observable via a specified function and emit items based on the results of this function
 * Finally, register an observer for this observable, get the validation result in `onNext()`
+# Some useful operators
+* `buffer`: gather items in bundles and emit it these bundles
+* `map`: transform items emitted by Observable by apply a function to that item
+* `average`: calculate average of all number emitted and emit that average
