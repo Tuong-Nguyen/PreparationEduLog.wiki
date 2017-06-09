@@ -44,3 +44,15 @@ public abstract class ActivityModule {
 * Annotate with **@Module**
 * Help the sub components in `subcomponent` parameter are available
 * Binds the **builder** of the subcomponent to `AndroidInjector.Factory`
+## Application
+### ApplicationComponent interface
+```java
+@Component(modules = {ActivityModule.class, AndroidInjectionModule.class})
+public interface ApplicationComponent {
+    void inject(MyApplication application);
+}
+```
+* Responsible for injecting the **Application** class
+* **@Component** annotation with the `modules` parameter to specify which modules are used to create implementation of the component
+   * `ActivityModule` make use of subcomponent to inject activities
+   * `AndroidInjectionModule` is needed to ensure the binding of Android component (Activity, Fragment, ...)
