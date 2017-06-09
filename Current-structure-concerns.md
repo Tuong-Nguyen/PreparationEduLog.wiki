@@ -19,3 +19,8 @@ Use the above technical knowledge to assess the current structure
 * Bad:
    * What's wrong?
    * How to improve?
+
+# Concerns
+* Dagger is not used
+* Apply Dagger to apply dependency injection for related Android component (Activity, Fragment)? Should or should not?
+
