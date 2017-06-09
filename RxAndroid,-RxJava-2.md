@@ -52,7 +52,6 @@ Observable<List<User>> observable = githubService.getContributors(owner, repo);
 ```
 
 ## Register an observer to receive notification
-Subscription had renamed to Disposable since version 2
 ```java
 mDisposable = observable
         .subscribeOn(Schedulers.io())   // Run I/O task (get list of contributors) on I/O thread
@@ -71,6 +70,8 @@ mDisposable = observable
 ```
 ## Controlling subscription
 * Unsubscribe using Disposable:
+
+Subscription had renamed to Disposable since version 2
 ```
 Disposable disposable = observable.subscribe(observer);
 disposable.dispose();
