@@ -77,7 +77,7 @@ disposable.dispose();
 ```
 * Use Subscriber:
 
-We no longer register a Subscriber to Observable, instead of that, we must use `Flowable` - Which is similar to Observable, but has few differences: https://github.com/ReactiveX/RxJava/wiki/What's-different-in-2.0#observable-and-flowable
+We can no longer register a Subscriber to Observable, instead of that, we must use `Flowable` - which is similar to Observable, but has a few differences: https://github.com/ReactiveX/RxJava/wiki/What's-different-in-2.0#observable-and-flowable
 
 `ResourceSubscriber` is one kind of Subscriber which can unsubscribe (or dispose) itself
 ```java
