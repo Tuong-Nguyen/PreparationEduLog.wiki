@@ -27,3 +27,6 @@ Implements presentation logic by directing **UI changes** and handling **user in
 * Define a **View Surface**
 ## Whatever
 Whatever
+
+Read more:
+* [Android data binding](Android-data-binding)
