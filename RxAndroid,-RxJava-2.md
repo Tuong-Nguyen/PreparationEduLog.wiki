@@ -71,7 +71,7 @@ mDisposable = observable
 ## Controlling subscription
 * Unsubscribe using Disposable:
 
-Subscription had renamed to Disposable since version 2
+Subscription has been renamed to Disposable since version 2
 ```
 Disposable disposable = observable.subscribe(observer);
 disposable.dispose();
