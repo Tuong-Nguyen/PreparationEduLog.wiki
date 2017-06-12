@@ -37,8 +37,12 @@ Use the above technical knowledge to assess the current structure
 | Authentication        |     v    |    v   | User story not completed         |
 | Unit test             |     v    |    v   | Partial                          |
 ## Questions
-* Can change project structure?
+* Can change project structure or techniques?
 * Working process
    * Who will review code?
    * What's reviewing tool?
+* Web API
+   * When it is available? Where it is hosting?
+   * Can we have the resource and mock the api?
 * How many percentage of unit test?
+* Layout constraint, it's not mandatory
