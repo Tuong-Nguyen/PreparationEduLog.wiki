@@ -44,5 +44,5 @@ Use the above technical knowledge to assess the current structure
 * Web API
    * When it is available? Where it is hosting?
    * Can we have the resource and mock the api?
-* How many percentage of unit test?
+* What must have unit tests? (ex: presenter)
 * Layout constraint, it's not mandatory
