@@ -36,3 +36,9 @@ Use the above technical knowledge to assess the current structure
 | Motion detection      |     x    |    v   |                                  |
 | Authentication        |     v    |    v   | User story not completed         |
 | Unit test             |     v    |    v   | Partial                          |
+## Questions
+* Can change project structure?
+* Working process
+   * Who will review code?
+   * What's reviewing tool?
+* How many percentage of unit test?
