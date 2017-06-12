@@ -21,6 +21,18 @@ Use the above technical knowledge to assess the current structure
    * How to improve?
 
 # Concerns
-* Dagger is not used
-* Apply Dagger to apply dependency injection for related Android component (Activity, Fragment)? Should or should not?
+| Current project              | Applying | Should | Suggestion / Note                                                           |
+|-----------------------|----------|--------|-----------------------------------------------------------------------------|
+| Package by components |     v    |    x   | Package by features                                                         |
+| All UseCase use Rx    |     v    |    v   | Only networking or I/O operation use Rx                                     |
+| MVP                   |     v    |    v   | Impact: need cover lifecycle of Android components in Presenter             |
+| Data binding          |     x    |    v   | 2-way binding                                                               |
+| Dagger                |     v    |    v   | DO NOT apply Dagger for all DI, ex: Android components (Activity, fragment) |
+| API                   |     x    |        | Mock                                                                        |
 
+| Features              | Applying | Should | Suggestion / Note                                                           |
+|-----------------------|----------|--------|-----------------------------------------------------------------------------|
+| Event tracking        |     v    |    v   | Apply partial, need double-check |
+| Motion detection      |     x    |    v   |                                  |
+| Authentication        |     v    |    v   | User story not completed         |
+| Unit test             |     v    |    v   | Partial                          |
