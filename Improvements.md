@@ -1,1 +1,1 @@
-test
+- Validation code is quite tedious. Could we use a library for it? - Apache Common Validation (https://commons.apache.org/proper/commons-validator/)
