@@ -1,1 +1,2 @@
 - Validation code is quite tedious. Could we use a library for it? - Apache Common Validation (https://commons.apache.org/proper/commons-validator/)
+- MVP: Use Rx in IView for notifying Presenter user interaction. With this, we do not need IPresenter interface (ie: we include IPresenter method into IView as event)  
