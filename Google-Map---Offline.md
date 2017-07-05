@@ -15,4 +15,4 @@ osmdroid is a (almost) full/free replacement for Android's MapView (v1 API) clas
 
 But don't worry! Google Maps automatically cache map images at each zoom levels of visited location for offline usage. If there are no internet connection, those images will be used so that or app can function normally.
 
-If we go to a position which wasn't visit before, a blank portion will be displayed instead. To avoid that, we can download tiles from Google service, ex: http://mt1.google.com/vt/lyrs=m&x=1325&y=3143&z=13, and determine which tiles will be used by applying the technique as being discussed here: https://developers.google.com/maps/documentation/javascript/maptypes#WorldCoordinates
+If we go to a position which wasn't visit before, a blank portion will be displayed instead. To avoid that, we can download tiles from Google service: http://mt1.google.com/vt/lyrs=m&x=1325&y=3143&z=13, and determine which tiles will be used by applying the technique as being discussed here: https://developers.google.com/maps/documentation/javascript/maptypes#WorldCoordinates
