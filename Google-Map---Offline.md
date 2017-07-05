@@ -13,7 +13,7 @@ https://stackoverflow.com/questions/26772990/can-we-cache-google-map-programatic
 
 osmdroid is a (almost) full/free replacement for Android's MapView (v1 API) class. It also includes a modular tile provider system with support for numerous online and offline tile sources and overlay support with built-in overlays for plotting icons, tracking location, and drawing shapes.
 
-**_But don't worry!_** Google Maps automatically cache map images at each zoom levels of visited location for offline usage. If there are no internet connection, those images will be used so that or app can function normally.
+**_But don't worry!_** Google Maps automatically cache map images at each zoom levels of visited location for offline usage. If there are no internet connection, those images will be used so that our app can function normally.
 
 If we go to a position which wasn't visited before, a blank portion will be displayed instead. To avoid that, we can use custom TileProvider to draw overlay map.
 * To determining which tiles will be used at a specified position, we can apply the technique as being discussed here: https://developers.google.com/maps/documentation/javascript/maptypes#WorldCoordinates
