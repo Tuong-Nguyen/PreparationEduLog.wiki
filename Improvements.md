@@ -3,4 +3,4 @@
 - Code Coverage: Add code coverage tool for examining how much code are tested.
 - Jenkins: Add Jenkins for CI
 - Retrofit: Add interceptor for Observable for subscribeOn(io)
-- UseCase: add Param as member variable so that it becomes a Command
+- UseCase: Add UseCaseCommand class - add Param as member variable so that it becomes a Command
