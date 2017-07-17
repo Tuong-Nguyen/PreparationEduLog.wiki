@@ -5,3 +5,4 @@
 - Retrofit: Add interceptor for Observable for subscribeOn(io)
 - UseCase: Add UseCaseCommand class - add Param as member variable so that it becomes a Command
 - Mock: any vs any(T) & Answer
+- Gradle: run tests 
