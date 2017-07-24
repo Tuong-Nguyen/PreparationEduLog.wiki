@@ -1,0 +1,1 @@
+- Localization: texts which are displayed should be placed in strings.xml (there are many texts in code which are not defined in this file)
